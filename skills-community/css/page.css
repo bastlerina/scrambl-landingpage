@@ -203,3 +203,10 @@ main > section { position: relative; }
 /* Sehr schmale Bildschirme: nichts darf überstehen */
 .sc-grid > *, .pg-start > *, .pg-figboxes > * { min-width: 0; }
 @media (max-width: 479px) { .sc-card__title { white-space: normal; } .pg-figboxes .pg-fig { padding: 20px 10px; } .pg-figboxes .pg-fig__num { font-size: 1.375rem; } .pg-fig__label { font-size: .75rem; } }
+
+/* Offene Liste untereinander */
+@media (min-width: 768px) { .pg-open.pg-open--stack { grid-template-columns: 1fr; max-width: 760px; } }
+
+/* Einstieg: Lauftext etwas breiter, mehr Luft nach dem Button */
+.pg-hero .sc-lead { max-width: 784px; }
+.pg-hero .sc-btn { margin-bottom: var(--sc-space-3); }

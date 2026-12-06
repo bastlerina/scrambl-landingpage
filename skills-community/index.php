@@ -17,6 +17,12 @@
 <meta property="og:description" content="Verlässliches Wissen zum Schweizer Arbeitsmarkt direkt in Claude. Fünf Fälle kostenlos testen, danach Mitglied der Skills Community werden.">
 <meta property="og:url" content="https://scrambl.org/skills-community/">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Scrambl.">
+<meta property="og:image" content="https://scrambl.org/skills-community/assets/img/og-hr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://scrambl.org/skills-community/assets/img/og-hr.jpg">
 <link rel="icon" type="image/png" href="assets/img/favicon-32.png">
 <link rel="preload" href="fonts/montserrat-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/montserrat-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -28,7 +34,7 @@
 <a class="pg-skip" href="#inhalt">Zum Inhalt springen</a>
 <nav class="sc-nav" aria-label="Hauptnavigation">
   <div class="sc-container sc-nav__inner">
-    <a class="sc-nav__logo" href="#top" aria-label="Scrambl. zum Seitenanfang"><img src="assets/img/scrambl-wortmarke-grau.svg" alt="Scrambl." width="120" height="28"></a>
+    <a class="sc-nav__logo" href="./" aria-label="Scrambl. zum Seitenanfang"><img src="assets/img/scrambl-wortmarke-grau.svg" alt="Scrambl." width="120" height="28"></a>
     <ul class="sc-nav__links"><li><a href="#starten">Anleitung</a></li><li><a href="#saeulen">Mehrwert</a></li><li><a href="#datenbank">Wissensquelle</a></li><li><a href="#mitgliedschaft">Mitgliedschaft</a></li><li><a href="#faq">FAQ</a></li><li class="pg-nav-cta"><a class="sc-btn sc-btn--primary sc-btn--sm" href="#starten" data-track="nav-cta">Kostenlos testen</a></li></ul>
     <button class="sc-nav__burger" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobileNav"><span></span><span></span><span></span></button>
   </div>
@@ -36,7 +42,7 @@
   <svg class="sc-nav__wave" viewBox="0 152 2736 54" preserveAspectRatio="none" style="height:clamp(16px,2.5vw,34px);width:100%" aria-hidden="true"><path fill="currentColor" d="M2737 170H1823C1267.5 170 716.5 204.5 435.5 204.5C154.5 204.5 0 192 0 192V150H2737V170Z"/></svg>
 </nav>
 <main id="inhalt">
-<section class="sc-hero sc-hero--center sc-section--tuerkis sc-on-tuerkis" id="top"><div class="sc-container"><div class="sc-hero__text pg-hero"><h1 class="sc-display">Fundiert beraten <strong>statt Bauchgefühl</strong><span class="sc-dot">.</span></h1><p class="sc-lead">Argumentieren Sie gegenüber Geschäftsleitung und Linienvorgesetzten mit verlässlichem Wissen zum Schweizer Arbeitsmarkt, mit aktuellen Stellendaten aus allen Regionen und Branchen. Und tauschen Sie sich in der Skills Community mit HR-Profis aus der ganzen Schweiz aus.</p><a class="sc-btn sc-btn--primary sc-btn--lg" href="#starten" data-track="hero-cta">Jetzt kostenlos ausprobieren</a></div></div></section>
+<section class="sc-hero sc-hero--center sc-section--tuerkis sc-on-tuerkis" id="einstieg"><div class="sc-container"><div class="sc-hero__text pg-hero"><h1 class="sc-display">Fundiert beraten <strong>statt Bauchgefühl</strong><span class="sc-dot">.</span></h1><p class="sc-lead">Argumentieren Sie gegenüber Geschäftsleitung und Linienvorgesetzten mit verlässlichem Wissen zum Schweizer Arbeitsmarkt, mit aktuellen Stellendaten aus allen Regionen und Branchen. Und tauschen Sie sich in der Skills Community mit HR-Profis aus der ganzen Schweiz aus.</p><a class="sc-btn sc-btn--primary sc-btn--lg" href="#starten" data-track="hero-cta">Jetzt kostenlos ausprobieren</a></div></div></section>
 <svg class="sc-wave" viewBox="0 0 2736 39.5" preserveAspectRatio="none" aria-hidden="true" style="color:var(--sc-seite-hell);background:linear-gradient(var(--sc-seite),var(--sc-seite)) top / 100% calc(100% - 3px) no-repeat"><path d="M2737 41H0V22C0 22 154.5 34.5 435.5 34.5C716.5 34.5 1267.5 0 1823 0H2737V41Z"/></svg>
 <section class="sc-section sc-section--hell sc-on-hell" id="starten"><div class="sc-container"><div class="sc-section-head sc-section-head--center"><h2>So starten Sie in drei Minuten<span class="sc-dot">.</span></h2><p class="sc-lead">Verbinden Sie den Konnektor «Scrambl. Skills Community» einmal mit Ihrem Claude-Pro-Abo, danach testen Sie fünf Fälle kostenlos, ohne Kreditkarte.</p></div><div class="pg-start"><div class="pg-video-wrap"><div class="pg-video"><video controls preload="none" playsinline poster="assets/video/poster.webp" width="1920" height="1080" aria-label="Video zur Einrichtung in Claude"><source src="assets/video/skills-community-anleitung.mp4" type="video/mp4"></video></div>
 </div><div class="sc-card pg-stepcard"><h3 class="sc-card__title">Anleitung</h3><ol class="pg-steps2"><li><span class="pg-steps2__n" aria-hidden="true">1</span><div><strong>Claude öffnen</strong><span>Zu den Einstellungen gehen. Voraussetzung: ein Claude-Pro-Abo.</span></div></li><li><span class="pg-steps2__n" aria-hidden="true">2</span><div><strong>Scrambl. Skills Community suchen</strong><span>Im Verzeichnis der Konnektoren nach «Scrambl. Skills Community» suchen.</span></div></li><li><span class="pg-steps2__n" aria-hidden="true">3</span><div><strong>Verbinden</strong><span>Auf «Verbinden» klicken. Herunterladen müssen Sie nichts.</span></div></li><li><span class="pg-steps2__n" aria-hidden="true">4</span><div><strong>Kostenloses Konto erstellen</strong><span>Mit E-Mail oder Login über Google bzw. Microsoft.</span></div></li><li><span class="pg-steps2__n" aria-hidden="true">5</span><div><strong>Erste Frage stellen</strong><span>Zurück in Claude stellen Sie Ihre erste Frage. Die ersten fünf Fälle sind gratis.</span></div></li></ol></div></div></div></section>
