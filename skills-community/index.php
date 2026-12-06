@@ -10,7 +10,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Skills Community für HR Professionals | Fundiert beraten statt Bauchgefühl</title>
+<title>Scrambl. Skills Community</title>
 <meta name="description" content="Verlässliches Wissen zum Schweizer Arbeitsmarkt direkt in Claude. Kostenlos ausprobieren, danach Mitglied der Skills Community werden: CHF 149 für 2027.">
 <link rel="canonical" href="https://scrambl.org/skills-community/">
 <meta property="og:title" content="Skills Community für HR Professionals | Fundiert beraten statt Bauchgefühl">
