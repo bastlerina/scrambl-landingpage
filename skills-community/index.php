@@ -73,7 +73,7 @@
 <footer class="sc-footer">
   <div class="sc-container sc-footer__inner">
     <img src="assets/img/scrambl-wortmarke-grau.svg" alt="Scrambl." width="112" height="26">
-    <nav aria-label="Rechtliches"><span>© 2026 Scrambl. AG</span><a href="https://www.scrambl.org">Kontakt</a><a href="/impressum.php">Impressum</a><a href="/agb.php">AGB</a><a href="/datenschutz.php">Datenschutz</a></nav>
+    <nav aria-label="Rechtliches"><span>© 2026 Scrambl. Alle Rechte vorbehalten.</span><a href="/impressum.php">Impressum</a><a href="/agb.php">AGB</a><a href="/datenschutz.php">Datenschutzrichtlinien</a></nav>
   </div>
 </footer>
 <script>
